@@ -4,6 +4,7 @@ A collection of Python exercises, labs, and small scripts from my Computer Scien
 
 ## What's Inside
 - `apply_discount_function.py` – Calculates a discounted price with input type and range validation.
+- `caesar_cipher.py` – Encrypts or decrypts text using a Caesar Cipher.
 
 ## Goals
 - Build strong fundamentals in Python syntax, functions, scope, and data structures.
