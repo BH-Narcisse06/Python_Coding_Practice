@@ -23,7 +23,7 @@ while play.lower().strip() == "y":
     user_guess = input("\nChoose rock, paper, or scissors: ").strip()
     computer_guess = random.choice(options)
 
-    while user_guess not in options:
+    while user_guess.lower() not in options:
         print("Your guess must be one of the specified strings")
         user_guess = input("\nChoose rock, paper, or scissors: ").strip()
     else:
